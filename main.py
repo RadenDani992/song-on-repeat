@@ -4,8 +4,8 @@ import os
 
 LINE = (
     "Bill Withers' 'Ain't No Sunshine' — 2:04, twenty-six 'I know's "
-    "in a row. For weeks on the last bus home, headphones on, I count "
-    "them every time, always lose track near twenty, replay to recount."
+    "in a row. Weeks of last buses home, headphones on, counting "
+    "them, losing track near twenty, replaying to recount."
 )
 
 
@@ -22,12 +22,11 @@ def main() -> None:
         "Ain't No Sunshine",
         "2:04",
         "twenty-six 'I know's in a row",
-        "For weeks",
-        "last bus home",
+        "Weeks of last buses home",
         "headphones on",
-        "every time",
-        "lose track near twenty",
-        "replay to recount",
+        "counting them",
+        "losing track near twenty",
+        "replaying to recount",
     ):
         assert part in LINE, part
     os.makedirs("/output", exist_ok=True)
